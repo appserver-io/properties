@@ -5,11 +5,11 @@
 	"homepage" : "https://github.com/appserver-io/properties",
 	"license" : "OSL-3.0",
 	"require" : {
-		"php" : ">=5.4.0 < 8.0",
-		"appserver-io/collections" : "~2.0"
+		"php" : ">=8.2",
+		"appserver-io/collections" : "^3.0"
 	},
 	"require-dev" : {
-		"appserver-io/build" : "~1.0"
+		"phpunit/phpunit" : "^10.5"
 	},
 	"autoload" : {
 		"psr-0" : {
@@ -19,7 +19,8 @@
 			]
 		}
 	},
-	"authors" : [{
+	"authors" : [
+		{
 			"name" : "Tim Wagner",
 			"email" : "tw@appserver.io",
 			"homepage" : "https://github.com/wagnert",

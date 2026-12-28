@@ -29,7 +29,7 @@ namespace AppserverIo\Properties;
  * @link      http://github.com/appserver-io/properties
  * @link      http://www.appserver.io
  */
-class PropertiesTest extends \PHPUnit_Framework_TestCase
+class PropertiesTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -37,10 +37,10 @@ class PropertiesTest extends \PHPUnit_Framework_TestCase
      * and expects an exception therefore.
      *
      * @return void
-     * @expectedException \AppserverIo\Properties\PropertyFileNotFoundException
      */
     public function testLoadWithPropertyFileNotFoundException()
     {
+        $this->expectException(\AppserverIo\Properties\PropertyFileNotFoundException::class);
         // initialize and load a not existent property file
         $properties = Properties::create();
         $properties->load(
@@ -53,10 +53,10 @@ class PropertiesTest extends \PHPUnit_Framework_TestCase
      * and expects an exception therefore.
      *
      * @return void
-     * @expectedException \AppserverIo\Properties\PropertyFileParseException
      */
     public function testLoadWithPropertyFileParseException()
     {
+        $this->expectException(\AppserverIo\Properties\PropertyFileParseException::class);
         // initialize and load a not existent property file
         $properties = Properties::create();
         $properties->load(
@@ -156,10 +156,10 @@ class PropertiesTest extends \PHPUnit_Framework_TestCase
      * invalid path and expects an exception therefore.
      *
      * @return void
-     * @expectedException \AppserverIo\Properties\PropertyFileStoreException
      */
     public function testStoreWithPropertyFileStoreException()
     {
+        $this->expectException(\AppserverIo\Properties\PropertyFileStoreException::class);
         // create a new property file
         $created = Properties::create();
         // set some properties
