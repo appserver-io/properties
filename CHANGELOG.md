@@ -1,3 +1,16 @@
+# Version 4.0.0
+
+## Bugfixes
+
+* None
+
+## Features
+
+* Compatibility with PHP 8 (requires at least 8.2)
+* Property filter matches the signature of \php_user_filter
+* Declare nullable parameters explicitly
+* Switch unit tests to PHPUnit 10.5
+
 # Version 3.0.0
 
 ## Bugfixes

@@ -47,7 +47,7 @@ class PropertyStreamFilter extends \php_user_filter
      *
      * @var \AppserverIo\Properties\StreamFilterParams
      */
-    public $params;
+    public mixed $params;
 
     /**
      * Returns the params.
@@ -71,7 +71,7 @@ class PropertyStreamFilter extends \php_user_filter
      * @return integer Whether the filter succeeded or not
      * @see php_user_filter::filter()
      */
-    public function filter($in, $out, &$consumed, $closing)
+    public function filter($in, $out, &$consumed, bool $closing): int
     {
 
         // load the properties from the params

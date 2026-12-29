@@ -61,7 +61,7 @@ class Properties extends HashMap implements PropertiesInterface
      *
      * @param \AppserverIo\Properties\Properties $defaults The properties we want want to use for initialization
      */
-    public function __construct(Properties $defaults = null)
+    public function __construct(?Properties $defaults = null)
     {
         // check if properties are passed
         if ($defaults != null) {
@@ -79,7 +79,7 @@ class Properties extends HashMap implements PropertiesInterface
      *
      * @return \AppserverIo\Properties\Properties The initialized properties
      */
-    public static function create(Properties $defaults = null)
+    public static function create(?Properties $defaults = null)
     {
         return new Properties($defaults);
     }
@@ -261,7 +261,7 @@ class Properties extends HashMap implements PropertiesInterface
     /**
      * Returns all properties with their keys as a String.
      *
-     * @return \AppserverIo\Lang\String String with all key -> properties pairs
+     * @return \AppserverIo\Lang\Strng String with all key -> properties pairs
      */
     public function toString()
     {

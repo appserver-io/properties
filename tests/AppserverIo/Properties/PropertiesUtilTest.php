@@ -29,7 +29,7 @@ namespace AppserverIo\Properties;
  * @link      http://github.com/appserver-io/properties
  * @link      http://www.appserver.io
  */
-class PropertiesUtilTest extends \PHPUnit_Framework_TestCase
+class PropertiesUtilTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -115,7 +115,7 @@ class PropertiesUtilTest extends \PHPUnit_Framework_TestCase
 
         // initialize the mock properties
         $mockProperties = $this->getMockBuilder($interface = 'AppserverIo\Properties\PropertiesInterface')
-            ->setMethods(get_class_methods($interface))
+            ->onlyMethods(get_class_methods($interface))
             ->getMock();
         $mockProperties->expects($this->once())
             ->method('getKeys')
